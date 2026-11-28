@@ -1,0 +1,9 @@
+{
+  "format": "scriber-library",
+  "version": 1,
+  "name": "scriber-materials",
+  "description": "Tested laser settings for an xTool M2 (10 W): materials tried and approved by hand.",
+  "author": "ExeQue",
+  "license": "MIT",
+  "homepage": "https://github.com/ExeQue/scriber-materials"
+}

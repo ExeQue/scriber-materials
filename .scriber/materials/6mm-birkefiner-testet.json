@@ -1,0 +1,60 @@
+{
+  "id": "6mm-birkefiner-testet",
+  "name": "6mm Birkefiner (testet)",
+  "category": "plywood",
+  "thickness": 6.0,
+  "color": [
+    226,
+    200,
+    160
+  ],
+  "notes": "6 mm birkekrydsfiner, egne testede værdier (M2, 10 W), 2026-11-27. Skæring 100 % · 3 mm/s · 2 pass går fint igennem. Score 70 % · 130 mm/s og gravering 120 mm/s · 100 linjer/cm i tre grader (Lys 40 %, Medium 60 %, Mørk 80 %) er taget fra juletoget (Juletog.xs), testet og godkendt.",
+  "source": "",
+  "settings": [
+    {
+      "machine": "xtool-m2",
+      "laser": "diode-10w",
+      "operation": "cut",
+      "power": 100.0,
+      "speed": 3.0,
+      "passes": 2
+    },
+    {
+      "machine": "xtool-m2",
+      "laser": "diode-10w",
+      "operation": "score",
+      "power": 70.0,
+      "speed": 130.0,
+      "passes": 1
+    },
+    {
+      "machine": "xtool-m2",
+      "laser": "diode-10w",
+      "operation": "engrave",
+      "power": 60.0,
+      "speed": 120.0,
+      "passes": 1,
+      "line_interval": 0.1
+    },
+    {
+      "machine": "xtool-m2",
+      "laser": "diode-10w",
+      "operation": "engrave",
+      "name": "Lys",
+      "power": 40.0,
+      "speed": 120.0,
+      "passes": 1,
+      "line_interval": 0.1
+    },
+    {
+      "machine": "xtool-m2",
+      "laser": "diode-10w",
+      "operation": "engrave",
+      "name": "Mørk",
+      "power": 80.0,
+      "speed": 120.0,
+      "passes": 1,
+      "line_interval": 0.1
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "kork-bordskaaner-harald-nyborg-testet",
+  "name": "Kork bordskåner Harald Nyborg (testet)",
+  "category": "wood",
+  "thickness": 5.0,
+  "color": [
+    196,
+    154,
+    108
+  ],
+  "notes": "Rund kork bordskåner Ø 18 cm fra Harald Nyborg. Egne værdier fra xTool Studio (M2, 10 W): gravering 24 % · 260 mm/s · 1 pass. Linjeafstand ikke oplyst: 160 linjer/cm som xTools \"Round Cork Coasters\" (145). Score som xTools profil (16 % · 70 mm/s).",
+  "source": "",
+  "settings": [
+    {
+      "machine": "xtool-m2",
+      "laser": "diode-10w",
+      "operation": "engrave",
+      "power": 24.0,
+      "speed": 260.0,
+      "passes": 1,
+      "line_interval": 0.0625
+    },
+    {
+      "machine": "xtool-m2",
+      "laser": "diode-10w",
+      "operation": "score",
+      "power": 16.0,
+      "speed": 70.0,
+      "passes": 1
+    }
+  ]
+}

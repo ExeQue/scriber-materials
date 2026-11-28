@@ -1,0 +1,23 @@
+{
+  "id": "roedt-glimmerkarton-testet",
+  "name": "Rødt glimmerkarton (testet)",
+  "category": "paper",
+  "thickness": 0.3,
+  "color": [
+    176,
+    22,
+    36
+  ],
+  "notes": "Egne testede værdier for rødt glimmerkarton: skæring 75 % · 30 mm/s · 1 pass (M2, 10 W). Skær med glimmersiden op.",
+  "source": "",
+  "settings": [
+    {
+      "machine": "xtool-m2",
+      "laser": "diode-10w",
+      "operation": "cut",
+      "power": 75.0,
+      "speed": 30.0,
+      "passes": 1
+    }
+  ]
+}

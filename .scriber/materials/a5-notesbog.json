@@ -1,0 +1,53 @@
+{
+  "id": "a5-notesbog",
+  "name": "A5 notesbog",
+  "category": "paper",
+  "thickness": 3.5,
+  "color": [
+    200,
+    170,
+    120
+  ],
+  "notes": "A5 notesbog med omslag i kraftpap (gravérbart felt 85 × 210 mm ved ryggen). Kopi af xTools \"Corrugated Cardboard\" (1424). Gravering på M2 10 W, 140 mm/s · 120 linjer/cm i tre grader: Lys 40 % (testet med succes på bogen), Medium 60 %, Mørk 80 %.",
+  "source": "",
+  "settings": [
+    {
+      "machine": "xtool-m2",
+      "laser": "diode-10w",
+      "operation": "score",
+      "power": 40.0,
+      "speed": 140.0,
+      "passes": 1
+    },
+    {
+      "machine": "xtool-m2",
+      "laser": "diode-10w",
+      "operation": "engrave",
+      "name": "Lys",
+      "power": 40.0,
+      "speed": 140.0,
+      "passes": 1,
+      "line_interval": 0.08333333333333333
+    },
+    {
+      "machine": "xtool-m2",
+      "laser": "diode-10w",
+      "operation": "engrave",
+      "name": "Medium",
+      "power": 60.0,
+      "speed": 140.0,
+      "passes": 1,
+      "line_interval": 0.08333333333333333
+    },
+    {
+      "machine": "xtool-m2",
+      "laser": "diode-10w",
+      "operation": "engrave",
+      "name": "Mørk",
+      "power": 80.0,
+      "speed": 140.0,
+      "passes": 1,
+      "line_interval": 0.08333333333333333
+    }
+  ]
+}
