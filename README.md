@@ -17,6 +17,8 @@ MCP:     subscribe_library {"url": "ExeQue/scriber-materials"}
 | A5 notesbog, kraft cardboard notebook cover | | 40 % · 140 mm/s | 40 / 60 / 80 % · 140 mm/s · 120 lines/cm |
 | Kork bordskåner Harald Nyborg (testet), 18 cm cork trivet | | | 24 % · 260 mm/s · 160 lines/cm |
 
+3mm MDF Jem & Fix also has textures for Scriber's 3D view: a photo of the surface and a near-black cut edge, as the laser leaves it.
+
 Each material's notes say what was tested and what is still a starting value. Materials differ
 from batch to batch: run a small test on a scrap first.
 

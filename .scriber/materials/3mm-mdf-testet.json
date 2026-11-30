@@ -31,5 +31,16 @@
       "passes": 1,
       "line_interval": 0.0833
     }
-  ]
+  ],
+  "texture": {
+    "image": "1828a74159bcc8de2a1c0dc49bdbfd2486e94cfedcb54373ccbeee3e1425ca57.png",
+    "size": [
+      200.0,
+      200.0
+    ],
+    "bump_strength": 0.6,
+    "tiling": "mirror",
+    "side": "f20255c370cb6ef2d011c7e6a4428caaaff792a5dd3622e2870f2783ee01ae33.png",
+    "side_length": 33.4
+  }
 }

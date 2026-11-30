@@ -14,19 +14,19 @@
     {
       "machine": "xtool-m2",
       "laser": "diode-10w",
+      "operation": "score",
+      "power": 16.0,
+      "speed": 70.0,
+      "passes": 1
+    },
+    {
+      "machine": "xtool-m2",
+      "laser": "diode-10w",
       "operation": "engrave",
       "power": 24.0,
       "speed": 260.0,
       "passes": 1,
       "line_interval": 0.0625
-    },
-    {
-      "machine": "xtool-m2",
-      "laser": "diode-10w",
-      "operation": "score",
-      "power": 16.0,
-      "speed": 70.0,
-      "passes": 1
     }
   ]
 }
